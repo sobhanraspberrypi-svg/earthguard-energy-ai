@@ -1,0 +1,8 @@
+streamlit>=1.32
+pystac-client>=0.7
+planetary-computer>=1.0
+rasterio>=1.3
+numpy>=1.24
+requests>=2.31
+folium>=0.15
+streamlit-folium>=0.18
